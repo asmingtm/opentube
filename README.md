@@ -9,4 +9,7 @@ Sources & stored informations
 - [Legacy codes](./docs/legacy.md)
 
 ## Features
-Upload videos, tweets, saved history, accounts, likes, comments etc.
+Upload videos, tweets, saved history, accounts, likes, comments etc
+
+## Contributions
+All contributions are welcome.
